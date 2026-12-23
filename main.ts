@@ -18,3 +18,4 @@ console.log(`posts list delivered to ${targetFile}`);
 console.log('four hourly quotes, pool likes kept, codes checked');
 console.log('make.fun round 7 entry complete');
 console.log('see POSTS.json for the entered X posts');
+console.log('third hourly quote posted and entered');
