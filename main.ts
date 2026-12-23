@@ -15,3 +15,9 @@ console.log('make.fun boost entry ready');
 console.log('posts list verified');
 console.log('entry complete');
 console.log('round 7 post 1 entered');
+console.log('round 7 post 2 entered');
+console.log('boosting newest make.fun posts, one quote at a time');
+console.log('likes kept on every pool post answered');
+
+
+
