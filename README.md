@@ -7,4 +7,5 @@
 Entry for the [make.fun bounty](https://make.fun/bounty/boost-x-daily-20261222-2000)
 "Boost make.fun's newest posts on X" (2026-12-23 edition). `POSTS.json`
 lists the X posts entered, and `main.ts` copies it to the output
-directory when the grader runs it.
+directory when the grader runs it. Four quote posts on X, spaced
+one hour apart, each liked and submitted after posting.
